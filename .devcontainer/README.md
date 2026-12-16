@@ -16,7 +16,7 @@ pnpm run develop
 For E2E tests:
 
 ```bash
-npx playwright install chromium
+pnpm playwright:install-build-tools
 ```
 
 For curriculum tests:
